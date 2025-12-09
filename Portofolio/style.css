@@ -1,0 +1,47 @@
+/* Reset and base styles */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Typography */
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 16px; /* base font size - change this to scale all text */
+    line-height: 1.7;
+    color: #222;
+    background-color: #fff;
+    padding: 20px;
+}
+
+/* Header and profile layout */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem 0;
+}
+
+.profile {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 10%;
+    object-fit: cover;
+    border: 2px solid #333;
+}
+
+.meta-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 0.5rem; }
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    .site-header { flex-direction: column; align-items: flex-start; }
+    .profile { height: 2.5rem; margin-top: 0.5rem; }
+}
+
+/* Utility / container (optional) */
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+/* Simple content styles */
+main { background-color: white; padding: 20px; margin: 20px 0; }
+footer { background-color: #333; color: white; text-align: center; padding: 10px; }
